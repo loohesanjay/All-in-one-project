@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Mini Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>All-in-One Mini Projects</h1>
+
+    <section id="chatApp">
+      <h2>1. Chat Application</h2>
+      <div id="chatMessages"></div>
+      <input type="text" id="chatInput" placeholder="Type a message">
+      <button id="sendBtn">Send</button>
+    </section>
+
+    <section id="fileUploader">
+      <h2>2. Drag & Drop File Uploader</h2>
+      <div id="dropArea">Drop files here</div>
+      <div id="filePreview"></div>
+    </section>
+
+    <section id="musicPlayer">
+      <h2>3. Music Player</h2>
+      <div id="player">
+        <p id="songTitle"></p>
+        <button id="prev">Prev</button>
+        <button id="play">Play</button>
+        <button id="pause">Pause</button>
+        <button id="next">Next</button>
+        <input type="range" id="volume" min="0" max="1" step="0.1">
+      </div>
+    </section>
+
+    <section id="imageSlider">
+      <h2>4. Image Slider</h2>
+      <img id="slideImage" src="https://via.placeholder.com/300" width="300">
+      <div>
+        <button id="prevImg">Previous</button>
+        <button id="nextImg">Next</button>
+      </div>
+    </section>
+
+    <section id="loanCalculator">
+      <h2>5. Loan EMI Calculator</h2>
+      <input type="number" id="loanAmount" placeholder="Loan Amount">
+      <input type="number" id="interestRate" placeholder="Interest %">
+      <input type="number" id="loanYears" placeholder="Years">
+      <button id="calcEMI">Calculate</button>
+      <div id="emiResult"></div>
+    </section>
+
+    <section id="darkMode">
+      <h2>6. Dark Mode Toggle</h2>
+      <button id="toggleDark">Toggle Dark Mode</button>
+    </section>
+
+    <section id="studentManagement">
+      <h2>7. Student Management System</h2>
+      <input type="text" id="studentName" placeholder="Name">
+      <input type="number" id="studentAge" placeholder="Age">
+      <input type="text" id="studentClass" placeholder="Class">
+      <input type="text" id="studentGrade" placeholder="Grade">
+      <button id="addStudent">Add Student</button>
+      <input type="text" id="searchStudent" placeholder="Search by Name">
+      <table id="studentTable" border="1" width="100%"></table>
+    </section>
+
+    <section id="taskManager">
+      <h2>8. Task Manager</h2>
+      <input type="text" id="taskName" placeholder="Task">
+      <select id="taskCategory">
+        <option>Work</option><option>Personal</option><option>Study</option>
+      </select>
+      <input type="date" id="taskDate">
+      <button id="addTask">Add</button>
+      <div id="taskList"></div>
+    </section>
+
+    <section id="bookstore">
+      <h2>9. Online Bookstore</h2>
+      <input type="text" id="bookTitle" placeholder="Title">
+      <input type="text" id="bookAuthor" placeholder="Author">
+      <input type="number" id="bookPrice" placeholder="Price">
+      <input type="text" id="bookCategory" placeholder="Category">
+      <button id="addBook">Add Book</button>
+      <input type="text" id="searchBook" placeholder="Search">
+      <div id="bookList"></div>
+    </section>
+
+    <section id="attendance">
+      <h2>10. Employee Attendance</h2>
+      <input type="text" id="empName" placeholder="Name">
+      <input type="text" id="empDept" placeholder="Department">
+      <select id="empStatus"><option>Present</option><option>Absent</option></select>
+      <button id="addEmp">Add Employee</button>
+      <div id="empList"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
